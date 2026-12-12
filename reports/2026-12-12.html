@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent 技能雷达 · 2026-12-12</title>
+<style>
+  :root { --bg:#f4f6fb; --card:#fff; --ink:#1f2430; --sub:#6b7280; --line:#e7eaf2;
+           --accent:#4f6ef7; --accent-soft:#eef1ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
+  .wrap { max-width:1080px; margin:0 auto; padding:28px 18px 60px; }
+  header { background:linear-gradient(135deg,#4f6ef7,#7a5cf0); color:#fff;
+            border-radius:18px; padding:26px 28px; margin-bottom:22px; }
+  header h1 { margin:0 0 6px; font-size:22px; }
+  header p { margin:0; opacity:.9; font-size:14px; }
+  h2 { font-size:17px; margin:26px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+           padding:16px 16px 14px; display:flex; flex-direction:column; gap:10px;
+           transition:box-shadow .15s; }
+  .card:hover { box-shadow:0 6px 20px rgba(79,110,247,.12); }
+  .card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+  .name { font-weight:700; font-size:15px; color:var(--ink); text-decoration:none; word-break:break-all; }
+  .name:hover { color:var(--accent); }
+  .badges { display:flex; flex-wrap:wrap; gap:6px; }
+  .badge { font-size:12px; color:var(--sub); background:var(--bg);
+            border-radius:999px; padding:3px 10px; }
+  .badge.fresh { color:#0a8f5b; background:#e6f6ee; }
+  .badge.lang { color:var(--accent); background:var(--accent-soft); }
+  .intro { margin:0; font-size:14px; color:#333845; flex:1; }
+  .card-foot { display:flex; justify-content:space-between; align-items:center; }
+  .muted { font-size:12px; color:var(--sub); }
+  .cta { font-size:13px; color:var(--accent); text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🎯 Agent 技能 · 高星精选雷达</h1>
+    <p>2026-12-12 · 主榜 stars&gt;1000 · Claude/Agent Skills 与 Agent 工具/插件 · 每日自动更新</p>
+    <p>本周（12-07 ~ 12-13）第 6/7 天 · 今日新增 13 项 · 本周已累计 122 项（同一仓库一周只出现一次，跨周不限）</p>
+  </header>
+  
+    <section>
+      <h2>Claude / Agent Skills</h2>
+      <div class="grid">
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/kaomei/stickman-video-director">kaomei/stickman-video-director</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 11.4k</span>
+        <span class="badge">🍴 1.9k</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 AI 代理技能（Claude Code、Codex 等）：将任何脚本转换为火柴人动画视频，用于无脸 YouTube、短视频和 TikTok。20 多种风格，带旁白、字幕和音效。免费且开源（MIT）。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 1 天前</span>
+        <a class="cta" href="https://github.com/kaomei/stickman-video-director">访问仓库 →</a>
+      </div>
+    </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Agent 工具 / 插件</h2>
+      <div class="grid">
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/everyinfra/everyinfra-agent-plugins">everyinfra/everyinfra-agent-plugins</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 1.6k</span>
+        <span class="badge">🍴 15</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 EveryInfra MCP 服务器和代理插件：适用于 TikTok、Instagram、亚马逊、YouTube、小红书和抖音的爬虫 API。覆盖 114 个平台的 816 个数据 API，价格低至 $0.56/1K 次调用。适用于 Claude Code、Cursor、Codex。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 0 天前</span>
+        <a class="cta" href="https://github.com/everyinfra/everyinfra-agent-plugins">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/jordanrendric/claude-video-vision">jordanrendric/claude-video-vision</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 1.6k</span>
+        <span class="badge">🍴 192</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 赋予Claude观看和理解视频的能力——具备帧提取和多模态音频分析功能的Claude Code插件</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 58 天前</span>
+        <a class="cta" href="https://github.com/jordanrendric/claude-video-vision">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/ray-lothian/UserAgent-Switcher">ray-lothian/UserAgent-Switcher</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 1.6k</span>
+        <span class="badge">🍴 202</span>
+        <span class="badge lang">JavaScript</span>
+      </div>
+      <p class="intro">📝 一款高度可配置的用户代理欺骗浏览器扩展程序</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 0 天前</span>
+        <a class="cta" href="https://github.com/ray-lothian/UserAgent-Switcher">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/gufo-org/gufo">gufo-org/gufo</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 1.5k</span>
+        <span class="badge">🍴 285</span>
+        <span class="badge lang">C++</span>
+      </div>
+      <p class="intro">📝 AMD Strix Halo 的开源 AI 引擎。文本、嵌入、语音、图像和视频模型集成在一个二进制文件中，提供与 OpenAI 兼容的 API，支持编码代理缓存和模型扩展。适用于 Linux 和 Windows。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 0 天前</span>
+        <a class="cta" href="https://github.com/gufo-org/gufo">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/agentplugins/agent-plugins-spec">agentplugins/agent-plugins-spec</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 1.5k</span>
+        <span class="badge">🍴 84</span>
+        <span class="badge lang">—</span>
+      </div>
+      <p class="intro">📝 代理插件 — 用于将代理扩展打包为可分发插件的开放标准</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 2 天前</span>
+        <a class="cta" href="https://github.com/agentplugins/agent-plugins-spec">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/anomalyco/browse">anomalyco/browse</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 1.4k</span>
+        <span class="badge">🍴 112</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 让您的 AI 代理使用您的真实浏览器：MCP 服务器和 Chromium 扩展程序</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 0 天前</span>
+        <a class="cta" href="https://github.com/anomalyco/browse">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/ruc-datalab/EvoOntology">ruc-datalab/EvoOntology</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 1.4k</span>
+        <span class="badge">🍴 131</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 EvoOntology：面向数据代理的自进化本体层 ⚙️ EvoOntology 插件为 Claude Code/Codex 建立并进化本体层</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 13 天前</span>
+        <a class="cta" href="https://github.com/ruc-datalab/EvoOntology">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/specstoryai/getspecstory">specstoryai/getspecstory</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 1.4k</span>
+        <span class="badge">🍴 93</span>
+        <span class="badge lang">Go</span>
+      </div>
+      <p class="intro">📝 为您的常用 AI IDE 或终端代理安装我们的本地优先扩展。使用 Lore 将您的历史记录处理为可重复使用的技能。将您的对话同步到云端。提交问题和请求。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 2 天前</span>
+        <a class="cta" href="https://github.com/specstoryai/getspecstory">访问仓库 →</a>
+      </div>
+    </article>
+      </div>
+    </section>
+  
+
+    <section>
+      <h2>Agent 工具 / 插件</h2>
+      <div class="grid">
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/wecode-ai/RunVSAgent">wecode-ai/RunVSAgent</a>
+        
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 712</span>
+        <span class="badge">🍴 106</span>
+        <span class="badge lang">Kotlin</span>
+      </div>
+      <p class="intro">📝 在其他 IDE 平台上无缝运行基于 VSCode 的编码代理和扩展，弥合 VSCode 生态系统与其他开发环境之间的鸿沟。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 214 天前</span>
+        <a class="cta" href="https://github.com/wecode-ai/RunVSAgent">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/hofstadter-io/hof">hofstadter-io/hof</a>
+        
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 617</span>
+        <span class="badge">🍴 48</span>
+        <span class="badge lang">Go</span>
+      </div>
+      <p class="intro">📝 以 CUE 为中心的开发者体验。将模式、数据模型、确定性和代理代码生成、工作流和任务引擎、由 Dagger 提供支持的环境、编码助手和 VSCode 扩展统一起来，融为一体。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 221 天前</span>
+        <a class="cta" href="https://github.com/hofstadter-io/hof">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/galdawave/pickle-rick-extension">galdawave/pickle-rick-extension</a>
+        
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 452</span>
+        <span class="badge">🍴 43</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 此扩展将 Gemini CLI 转变为“泡菜瑞克”，一个超智能、傲慢但又极其胜任的工程角色。它通过持续的A实施一个严格的、迭代的软件开发生命周期。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 211 天前</span>
+        <a class="cta" href="https://github.com/galdawave/pickle-rick-extension">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/huggingface/hf-agents">huggingface/hf-agents</a>
+        
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 446</span>
+        <span class="badge">🍴 31</span>
+        <span class="badge lang">Shell</span>
+      </div>
+      <p class="intro">📝 HF CLI 扩展，用于运行由 llmfit 和 llama.cpp 提供支持的本地编码代理</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 262 天前</span>
+        <a class="cta" href="https://github.com/huggingface/hf-agents">访问仓库 →</a>
+      </div>
+    </article>
+      </div>
+    </section>
+</div>
+</body>
+</html>
