@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本周技能雷达汇总 · 2026-W50</title>
+<style>
+  :root { --bg:#f4f6fb; --card:#fff; --ink:#1f2430; --sub:#6b7280; --line:#e7eaf2;
+           --accent:#4f6ef7; --accent-soft:#eef1ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
+  .wrap { max-width:1080px; margin:0 auto; padding:28px 18px 60px; }
+  header { background:linear-gradient(135deg,#4f6ef7,#7a5cf0); color:#fff;
+            border-radius:18px; padding:26px 28px; margin-bottom:22px; }
+  header h1 { margin:0 0 6px; font-size:22px; }
+  header p { margin:0; opacity:.9; font-size:14px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:6px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; text-align:center; }
+  .stat b { display:block; font-size:24px; color:var(--accent); }
+  .stat span { font-size:13px; color:var(--sub); }
+  h2 { font-size:17px; margin:26px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+  table { width:100%; border-collapse:collapse; background:var(--card); border-radius:12px; overflow:hidden; }
+  th, td { text-align:left; padding:10px 14px; border-bottom:1px solid var(--line); font-size:14px; }
+  th { background:var(--accent-soft); color:var(--accent); font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+           padding:16px 16px 14px; display:flex; flex-direction:column; gap:10px; }
+  .card:hover { box-shadow:0 6px 20px rgba(79,110,247,.12); }
+  .card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+  .name { font-weight:700; font-size:15px; color:var(--ink); text-decoration:none; word-break:break-all; }
+  .name:hover { color:var(--accent); }
+  .badges { display:flex; flex-wrap:wrap; gap:6px; }
+  .badge { font-size:12px; color:var(--sub); background:var(--bg); border-radius:999px; padding:3px 10px; }
+  .badge.fresh { color:#0a8f5b; background:#e6f6ee; }
+  .badge.lang { color:var(--accent); background:var(--accent-soft); }
+  .badge.day { color:#9a6b00; background:#fff4dd; }
+  .intro { margin:0; font-size:14px; color:#333845; flex:1; }
+  .card-foot { display:flex; justify-content:space-between; align-items:center; }
+  .muted { font-size:12px; color:var(--sub); }
+  .cta { font-size:13px; color:var(--accent); text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>📅 本周技能雷达汇总 · 2026-W50</h1>
+    <p>12-07 ~ 12-13 · 本周收录 132 项（上周 118 项） · 同一仓库一周只出现一次（跨周不限）</p>
+  </header>
+  <div class="stats">
+    <div class="stat"><b>132</b><span>本周收录</span></div>
+    <div class="stat"><b>90</b><span>高星主榜</span></div>
+    <div class="stat"><b>42</b><span>新星观察</span></div>
+    <div class="stat"><b>7</b><span>覆盖天数</span></div>
+  </div>
+  <section>
+    <h2>📊 分类分布</h2>
+    <table><thead><tr><th>分类</th><th>收录数</th></tr></thead><tbody><tr><td>Agent 工具 / 插件</td><td>86</td></tr>
+<tr><td>Claude / Agent Skills</td><td>46</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>🏆 本周 Top 20（按 star 降序）</h2>
+    <div class="grid">
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/anthropics/skills">anthropics/skills</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 205.3k</span>
+        <span class="badge">🍴 24.1k</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 客服代表技能的公共存储库</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 8 天前</span>
+        <a class="cta" href="https://github.com/anthropics/skills">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/Leonxlnx/taste-skill">Leonxlnx/taste-skill</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 126.5k</span>
+        <span class="badge">🍴 8.6k</span>
+        <span class="badge lang">JavaScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 让编码代理更具特色的技能：艺术指导、参考图像以及浏览器检查，而非通用 AI 页面</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 9 天前</span>
+        <a class="cta" href="https://github.com/Leonxlnx/taste-skill">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/tt-a1i/archify">tt-a1i/archify</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 104.8k</span>
+        <span class="badge">🍴 7.2k</span>
+        <span class="badge lang">JavaScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 将任何想法、计划或代码库转化为交互式图表或一页式答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent 技能。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/tt-a1i/archify">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/career-ops-hq/career-ops">career-ops-hq/career-ops</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 87.0k</span>
+        <span class="badge">🍴 15.9k</span>
+        <span class="badge lang">JavaScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 开源人工智能求职代理和求职工具：在您申请之前，扫描招聘平台，根据您的简历对每个职位进行 1-5 分的评分，定制一份 ATS 友好型简历和求职信，提供面试准备和申请跟踪功能。它能帮助您</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/career-ops-hq/career-ops">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/lobehub/lobehub">lobehub/lobehub</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 86.5k</span>
+        <span class="badge">🍴 16.4k</span>
+        <span class="badge lang">TypeScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 🤯 LobeHub - 您团队中的超级代理。将超级代理添加到您的团队已在使用的聊天中。它们会自行承担工作，并且每周都会变得更出色。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/lobehub/lobehub">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/OpenMontageInc/OpenMontage">OpenMontageInc/OpenMontage</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 86.0k</span>
+        <span class="badge">🍴 11.8k</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 全球首个开源的代理式视频制作系统。12 条制作管线、100 多种工具、700 多项代理技能和制作知识文件。将您的 AI 编程助手转变为全功能视频制作工作室。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 11 天前</span>
+        <a class="cta" href="https://github.com/OpenMontageInc/OpenMontage">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 82.9k</span>
+        <span class="badge">🍴 5.7k</span>
+        <span class="badge lang">JavaScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 一种用于多阶段安全审计的编码代理技能，具有经过独立验证、可由机器读取的审计结果</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 89 天前</span>
+        <a class="cta" href="https://github.com/cloudflare/security-audit-skill">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 81.6k</span>
+        <span class="badge">🍴 7.6k</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/mvanhorn/last30days-skill">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/blader/humanizer">blader/humanizer</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 77.8k</span>
+        <span class="badge">🍴 6.1k</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 可从文本中去除 AI 生成写作迹象的代理技能</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 23 天前</span>
+        <a class="cta" href="https://github.com/blader/humanizer">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/cline/cline">cline/cline</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 72.1k</span>
+        <span class="badge">🍴 8.1k</span>
+        <span class="badge lang">TypeScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 作为 SDK、IDE 扩展或 CLI 助手的自主编码代理。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/cline/cline">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/K-Dense-AI/scientific-agent-skills">K-Dense-AI/scientific-agent-skills</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 59.9k</span>
+        <span class="badge">🍴 5.2k</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 将任何AI代理转变为AI科学家。全球领先的科学领域Agent技能库，受到全球25万多名科学家的青睐。提供177项经过验证的即用型技能，以及100多个涵盖生物学、化学、医学等领域的科学数据库。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/K-Dense-AI/scientific-agent-skills">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/anthropics/claude-plugins-official">anthropics/claude-plugins-official</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 49.3k</span>
+        <span class="badge">🍴 5.2k</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 由 Anthropic 管理的官方高质量 Claude 代码插件目录。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/anthropics/claude-plugins-official">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/zhayujie/CowAgent">zhayujie/CowAgent</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 48.3k</span>
+        <span class="badge">🍴 10.5k</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 开源个人人工智能助手与Agent Harness。规划任务，运行工具和技能，通过记忆和知识自我进化。多代理、多模型、多渠道。轻量级、可扩展、一行代码即可安装。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 5 天前</span>
+        <a class="cta" href="https://github.com/zhayujie/CowAgent">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/zhaoxuya520/reverse-skill">zhaoxuya520/reverse-skill</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 45.9k</span>
+        <span class="badge">🍴 6.9k</span>
+        <span class="badge lang">PowerShell</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 逆向工程/授权渗透测试/安全研究技能路由器包AI 驱动的路由 + 按需工具链引导 + 自我演进的知识库  支持 Claude Code、Kiro、Cursor、Cline、</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 28 天前</span>
+        <a class="cta" href="https://github.com/zhaoxuya520/reverse-skill">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/wshobson/agents">wshobson/agents</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 43.3k</span>
+        <span class="badge">🍴 4.6k</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 适用于 Claude Code、Codex CLI、Cursor、OpenCode、Antigravity CLI、GitHub Copilot 和 Pi 的插件、代理、技能和命令，使用 Markdown 一次性编写，并通过带有验证和评估功能的生成器适配到每种工具。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/wshobson/agents">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/vercel-labs/skills">vercel-labs/skills</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 42.8k</span>
+        <span class="badge">🍴 3.8k</span>
+        <span class="badge lang">TypeScript</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 开放式客服代表技能工具 - npx skills</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/vercel-labs/skills">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/virgiliojr94/book-to-skill">virgiliojr94/book-to-skill</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 40.0k</span>
+        <span class="badge">🍴 4.3k</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 将书籍和文档转化为结构化、按需提供的代理技能，供人工智能代理随时学习、参考和应用知识。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 5 天前</span>
+        <a class="cta" href="https://github.com/virgiliojr94/book-to-skill">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/VoltAgent/claude-code-skills">VoltAgent/claude-code-skills</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 38.1k</span>
+        <span class="badge">🍴 4.5k</span>
+        <span class="badge lang">—</span><span class="badge day">📅 12-13</span>
+      </div>
+      <p class="intro">📝 Claude Code技能：由官方开发团队和社区精心打造的1000多项代理技能合集，兼容Claude Code、Codex、Gemini CLI、Cursor等。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 0 天前</span>
+        <a class="cta" href="https://github.com/VoltAgent/claude-code-skills">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/vercel-labs/agent-skills">vercel-labs/agent-skills</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 35.6k</span>
+        <span class="badge">🍴 3.1k</span>
+        <span class="badge lang">JavaScript</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 Vercel 的官方代理技能合集</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 22 天前</span>
+        <a class="cta" href="https://github.com/vercel-labs/agent-skills">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/mksglu/context-mode">mksglu/context-mode</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 35.1k</span>
+        <span class="badge">🍴 2.4k</span>
+        <span class="badge lang">JavaScript</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 免费的本地插件，可将工具输出排除在您的编码代理的上下文窗口之外。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等配合使用</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 5 天前</span>
+        <a class="cta" href="https://github.com/mksglu/context-mode">访问仓库 →</a>
+      </div>
+    </article>
+    </div>
+  </section>
+    <section>
+      <h2>🌱 本周新星 Top 10（200~1000 star · 近 90 天活跃）</h2>
+      <div class="grid">
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/djlint/djLint">djlint/djLint</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 970</span>
+        <span class="badge">🍴 130</span>
+        <span class="badge lang">Python</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 适用于 Django、Jinja、Twig、Nunjucks、Handlebars、Mustache、Liquid、Go 模板、Angular、Tera、Askama 和 Mako 的 HTML 模板格式化工具和代码检查工具。将标记和模板语法一起格式化，并针对无障碍性进行代码检查，</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/djlint/djLint">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/unbrowse-ai/unbrowse">unbrowse-ai/unbrowse</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 964</span>
+        <span class="badge">🍴 88</span>
+        <span class="badge lang">Rust</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 将您的代理直接连接到任何应用的API，绕过反机器人机制。在为代理互联网做出贡献的同时赚取收入。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 8 天前</span>
+        <a class="cta" href="https://github.com/unbrowse-ai/unbrowse">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/HelpCode-ai/anythingmcp">HelpCode-ai/anythingmcp</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 858</span>
+        <span class="badge">🍴 145</span>
+        <span class="badge lang">TypeScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 企业代理Harness和MCP网关：将API、数据库、文件服务器和600多个连接器（SAP、Odoo、Etsy……）连接到Claude、ChatGPT、Microsoft Copilot和您的代理。记忆、技能、知识图谱、SSO/RBAC、审计</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 6 天前</span>
+        <a class="cta" href="https://github.com/HelpCode-ai/anythingmcp">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/narumiruna/pi-extensions">narumiruna/pi-extensions</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 829</span>
+        <span class="badge">🍴 169</span>
+        <span class="badge lang">TypeScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 Pi Coding Agent 扩展（AI Slops）的单仓（monorepo）</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 7 天前</span>
+        <a class="cta" href="https://github.com/narumiruna/pi-extensions">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/pskoett/self-improving-agent">pskoett/self-improving-agent</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 798</span>
+        <span class="badge">🍴 116</span>
+        <span class="badge lang">JavaScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 OpenClaw 的自我改进技能。它记录学习内容、错误和功能请求，以支持跨会话的持续改进。这是为技能市场打造的代理知识技能</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 52 天前</span>
+        <a class="cta" href="https://github.com/pskoett/self-improving-agent">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/dylantarre/animation-principles">dylantarre/animation-principles</a>
+        
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 771</span>
+        <span class="badge">🍴 75</span>
+        <span class="badge lang">—</span><span class="badge day">📅 12-09</span>
+      </div>
+      <p class="intro">📝 Disney&#x27;s 12 Animation Principles - Claude Code Skill Marketplace</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 347 天前</span>
+        <a class="cta" href="https://github.com/dylantarre/animation-principles">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/tarampampam/random-user-agent">tarampampam/random-user-agent</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 764</span>
+        <span class="badge">🍴 80</span>
+        <span class="badge lang">TypeScript</span><span class="badge day">📅 12-07</span>
+      </div>
+      <p class="intro">📝 😎 浏览器扩展程序，可自动将 User-Agent 替换为随机生成的 User-Agent</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 9 天前</span>
+        <a class="cta" href="https://github.com/tarampampam/random-user-agent">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/nicobailon/pi-messenger">nicobailon/pi-messenger</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 756</span>
+        <span class="badge">🍴 62</span>
+        <span class="badge lang">TypeScript</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 用于 Pi 编码代理的多代理通信扩展</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 9 天前</span>
+        <a class="cta" href="https://github.com/nicobailon/pi-messenger">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/wecode-ai/RunVSAgent">wecode-ai/RunVSAgent</a>
+        
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 712</span>
+        <span class="badge">🍴 106</span>
+        <span class="badge lang">Kotlin</span><span class="badge day">📅 12-12</span>
+      </div>
+      <p class="intro">📝 在其他 IDE 平台上无缝运行基于 VSCode 的编码代理和扩展，弥合 VSCode 生态系统与其他开发环境之间的鸿沟。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 215 天前</span>
+        <a class="cta" href="https://github.com/wecode-ai/RunVSAgent">访问仓库 →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <a class="name" href="https://github.com/chainbase-labs/Agentkey">chainbase-labs/Agentkey</a>
+        <span class="badge fresh">🟢 近期活跃</span>
+      </div>
+      <div class="badges">
+        <span class="badge">⭐ 670</span>
+        <span class="badge">🍴 76</span>
+        <span class="badge lang">Shell</span><span class="badge day">📅 12-08</span>
+      </div>
+      <p class="intro">📝 将您的 AI 代理连接到世界——网页搜索、社交媒体、加密货币和链上数据。一个插件，无需额外配置。</p>
+      <div class="card-foot">
+        <span class="muted">最近更新 26 天前</span>
+        <a class="cta" href="https://github.com/chainbase-labs/Agentkey">访问仓库 →</a>
+      </div>
+    </article>
+      </div>
+    </section>
+</div>
+</body>
+</html>
